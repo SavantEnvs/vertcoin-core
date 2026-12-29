@@ -1,0 +1,9 @@
+project: savantenvs/vertcoin-core
+target: eval_script
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+cmds:
+  - cmd: /mayhem/fuzz
+    libfuzzer: true
+    env:
+      FUZZ: eval_script
